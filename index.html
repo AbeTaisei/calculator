@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>電卓・割り勘計算機</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="calculator" aria-labelledby="calculator-title">
+        <h1 id="calculator-title">電卓</h1>
+
+        <div class="display" aria-live="polite">0</div>
+
+        <div class="keypad" aria-label="電卓ボタン">
+          <button class="key key--function" type="button" data-action="clear">
+            C
+          </button>
+          <button class="key key--function" type="button" data-action="backspace">
+            ←
+          </button>
+          <button class="key key--operator" type="button" data-action="operator" data-value="÷">
+            ÷
+          </button>
+          <button class="key key--operator" type="button" data-action="operator" data-value="×">
+            ×
+          </button>
+
+          <button class="key" type="button" data-action="number" data-value="7">7</button>
+          <button class="key" type="button" data-action="number" data-value="8">8</button>
+          <button class="key" type="button" data-action="number" data-value="9">9</button>
+          <button class="key key--operator" type="button" data-action="operator" data-value="-">
+            −
+          </button>
+
+          <button class="key" type="button" data-action="number" data-value="4">4</button>
+          <button class="key" type="button" data-action="number" data-value="5">5</button>
+          <button class="key" type="button" data-action="number" data-value="6">6</button>
+          <button class="key key--operator" type="button" data-action="operator" data-value="+">
+            ＋
+          </button>
+
+          <button class="key" type="button" data-action="number" data-value="1">1</button>
+          <button class="key" type="button" data-action="number" data-value="2">2</button>
+          <button class="key" type="button" data-action="number" data-value="3">3</button>
+          <button class="key key--equals" type="button" data-action="equals">＝</button>
+
+          <button class="key key--zero" type="button" data-action="number" data-value="0">0</button>
+          <button class="key" type="button" data-action="decimal">.</button>
+        </div>
+      </section>
+
+      <section class="history" aria-labelledby="history-title">
+        <h2 id="history-title">計算履歴</h2>
+        <p class="history__empty">まだ計算履歴はありません。</p>
+        <ul class="history__list"></ul>
+      </section>
+    </main>
+  </body>
+</html>
